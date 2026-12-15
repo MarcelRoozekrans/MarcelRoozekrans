@@ -68,12 +68,7 @@ MCP servers that give agents real understanding instead of a text search.
 ## GitHub activity
 
 <p align="center">
-  <img height="380" alt="GitHub stats" src="https://ghstats.dev/api/card?username=MarcelRoozekrans&amp;hide=followers,issues&amp;border_radius=8&amp;bg=0b1120&amp;text=cbd5e1&amp;title_color=22d3ee&amp;icon_color=22d3ee&amp;border_color=1e293b">
-  <img height="380" alt="Most used languages" src="https://ghstats.dev/api/langs?username=MarcelRoozekrans&amp;layout=donut_vertical&amp;max_langs=8&amp;border_radius=8&amp;bg=0b1120&amp;text=cbd5e1&amp;title_color=22d3ee&amp;icon_color=22d3ee&amp;border_color=1e293b">
-</p>
-
-<p align="center">
-  <sub>Cards by <a href="https://ghstats.dev">ghstats.dev</a> — regenerated on every page load.</sub>
+  <a href="https://gitshine.com/stats/MarcelRoozekrans"><img alt="MarcelRoozekrans' GitHub stats" src="https://gitshine.com/card/MarcelRoozekrans"></a>
 </p>
 
 ## Sponsor
