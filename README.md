@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <strong>285+</strong> NuGet packages &nbsp;·&nbsp; <strong>7.1M+</strong> downloads
+  <strong>285+</strong> NuGet packages &nbsp;·&nbsp; <strong>7.3M+</strong> downloads
 </p>
 
 ---
